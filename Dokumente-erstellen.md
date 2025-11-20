@@ -43,8 +43,11 @@ So ein Anker wird mit `[[neuer_anker]]` definiert.
 **Bitte beachten: Der Ankertext darf keine Großbuchstaben und Leerzeichen enthalten!**
 Am Ausgangspunkt für den Querverweis im Text muss entsprechend eingefügt werden: `<<neuer_anker>>` oder mit eigenem Alternativtext: `<<neuer_anker,Flußpiraten>>`
 
+#### Verweis/Link zu einem zweiten Artikel
+Ein anderer, wenngleich der wesentlich häufigere Fall ist, wenn der Zielpunkt des Ankers in einem anderen Artikel im selben Repository oder ev. sonst wo im Web liegt. Nehmen wir an, der Querverweis ist im Dokument *dokument-a.adoc* definiert und der Zielabschnitt in einem separaten Dokumentaber im selben Ordner, z.B. *dokument-b.adoc*. Dann kommt`xref: ` zum Einsatz. Wenn wir in diesem Fall auf den Abschnitt `==== Modulpositionen` verweisen wollen, so lautet der Querverweis: `xref:dokument-b.adoc#_modulpositionen[Angezeigter Text]`. 
+**Zu beachten ist**, dass hier der Eintrag „Angezeigter Text“ für den anzuzeigenden Text steht und **zwingend erforderlich** ist.
 
-
+#### Zielartikel nicht im selben Ordner
 
 
 
