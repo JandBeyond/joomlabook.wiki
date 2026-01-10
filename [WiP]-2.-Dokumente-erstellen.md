@@ -57,13 +57,13 @@ Angenommen, die Datei *dokument-a.adoc* liegt im Verzeichnis *Ordner-1*, das inn
 
 
 ### Codebeispiele hervorheben
-
+tbd
 
 ### Textboxen
-
+tbd
 
 ### Kleine Bemerkungen am Rand (Marginalien)
-
+tbd
 
 ## Tipps
 ### Asciidoctor Dateien im Browserfenster darstellen
