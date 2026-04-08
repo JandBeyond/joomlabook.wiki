@@ -6,10 +6,10 @@
 ```
 joomlabook/
 ├── book/
-│    ├── 01-einleitung		        Kapitelverzeichnis 01
+│    ├── 01-einleitung                  Kapitelverzeichnis 01
 │    │    ...
 │    ├── 17-custom-fields               Kapitelverzeichnis 17
-│    │    │   └── abschnitte/              Ordner enthält die Kapiteldateien (logisch nummeriert)                  
+│    │    │   └── abschnitte/           Ordner enthält die Kapiteldateien (logisch nummeriert)                  
 │    │    │       └── 01-xxx.adoc
 │    │    │       └── 02-yyy.adoc
 │    │    │       └── nn-zzz.adoc
