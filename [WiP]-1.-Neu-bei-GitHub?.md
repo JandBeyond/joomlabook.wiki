@@ -2,10 +2,10 @@
 Wenn du dich mit Github befassen willst oder musst, schau dir die [GitHub-Dokumentation](https://docs.github.com) an. Die ist wirklich hilfreich. Sie ist inzwischen fast vollständig auch auf Deutsch vorhanden. Wer sich bisher nicht mit der Versionsverwaltung Git und dem darauf aufbauenden GitHub befasst hat, dem wird die Artikelreihe [Get Started](https://docs.github.com/de/get-started) und besonders der Artikel [GitHub Flow](https://docs.github.com/de/get-started/using-github/github-flow) empfohlen.
 
 ### Optimale (optionale) Voraussetzungen
-* Eigener GitHub-Account eingerichtet
+* Eigenen GitHub-Account einrichten ([Authentifizierung](https://docs.github.com/de/authentication/keeping-your-account-and-data-secure/about-authentication-to-github), [Zwei-Faktor-Authentifizierung](https://docs.github.com/de/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication), [Commit-Signaturen](https://docs.github.com/de/authentication/managing-commit-signature-verification))
 * lokale [Git Installation](https://git-scm.com/install/) (mit Bedienung über Terminal)
 * ein [Git-Client](https://git-scm.com/tools/guis) (für GUI-Bedienung) oder gleich 
-* einen passenden Editor oder IDE (z.B. [VSCodium](https://vscodium.com/) bzw. [VSCode](https://code.visualstudio.com/Download)) 
+* einen passenden Editor oder IDE (z.B. [VSCodium](https://vscodium.com/) bzw. [VSCode](https://code.visualstudio.com/Download))
 
 ***
 # Mit Github zum Repository beitragen
